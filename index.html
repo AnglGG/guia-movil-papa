@@ -132,7 +132,7 @@
   .preset-btn:hover { border-color: var(--ink); color: var(--ink); }
   .preset-btn.active { background: var(--ink); color: #fff; border-color: var(--ink); }
 
-  .sliders-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .sliders-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .slider-card {
     background: #fff; border: 1px solid var(--line); border-radius: 14px;
     padding: 12px 12px 10px; display: flex; flex-direction: column; gap: 6px;
@@ -212,6 +212,7 @@
   .g-w7.warn { background: var(--warn-bg); color: var(--warn); }
   .g-price { margin-top: 4px; font-size: .8rem; font-weight: 600; padding: 5px 11px; border-radius: 999px; background: var(--ink); color: #fff; }
   .g-card.active .g-price { background: var(--good); }
+  .g-price small { display: block; font-size: .7rem; font-weight: 500; opacity: .85; }
 
   /* ---------- Selected phone spotlight ---------- */
   .detail-card {
@@ -281,6 +282,30 @@
   .d-pc .bad-ul li::before { content: "–"; position: absolute; left: 1px; font-weight: 700; color: var(--bad); }
 
   .d-more { border-top: 1px solid var(--line); }
+  .close-call { margin: 0 0 14px; padding: 12px 14px; border-radius: 12px; background: #FDF3E3; color: #6B3F05; font-size: .9rem; }
+  .close-call.firm { background: #E8F6F1; color: #0B5542; }
+  .close-call ul { list-style: none; margin-top: 6px; display: flex; flex-direction: column; gap: 4px; }
+  .close-call button { font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; background: none; border: 0; color: inherit; cursor: pointer; padding: 0; }
+  .cc-cond { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(0,0,0,.08); }
+  .ev-x { list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: .85rem; margin: 4px 0 10px; }
+  .ev-x li { overflow-wrap: anywhere; }
+  .ev-rev.dup { opacity: .65; }
+  .ev-read { display: block; font-size: .84rem; color: var(--ink-2); margin-top: 2px; }
+  .ev-note { font-size: .8rem; color: var(--muted); margin: 4px 0 8px; }
+  .ev-list { list-style: none; display: flex; flex-direction: column; gap: 10px; margin: 6px 0 14px; }
+  .ev-list li { display: grid; grid-template-columns: 150px 1fr; gap: 10px; align-items: baseline; }
+  .ev-list b { color: var(--ink); }
+  .ev-list .ev-n { font-weight: 700; color: var(--ink); }
+  .ev-est { font-size: .72rem; font-weight: 700; color: #B46509; background: #FDF3E3; padding: 1px 7px; border-radius: 999px; margin-left: 6px; }
+  .ev-h { font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 14px 0 6px; }
+  .ev-rev { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+  .ev-rev q { grid-column: 1 / -1; font-style: italic; color: var(--ink-2); }
+  .ev-prob { padding: 6px 0; border-top: 1px solid var(--line); }
+  .ev-g { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; margin-right: 6px; }
+  .ev-g.alta { color: #C0392B; } .ev-g.media { color: #B46509; } .ev-g.baja { color: var(--muted); }
+  .ev-sum { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
+  .ev-sum div { background: var(--soft); border-radius: 10px; padding: 10px 12px; overflow-wrap: anywhere; min-width: 0; }
+  @media (max-width: 640px) { .ev-list li { grid-template-columns: 1fr; gap: 2px; } .ev-sum { grid-template-columns: 1fr; } }
   .d-more details { border-bottom: 1px solid var(--line); }
   .d-more details:last-child { border-bottom: 0; }
   .d-more summary {
@@ -403,6 +428,7 @@
 
 <script src="data.js"></script>
 <script src="prices.js"></script>
+<script src="evidence.js"></script>
 <script src="page.js"></script>
 </body>
 </html>
