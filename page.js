@@ -132,9 +132,13 @@
     return { now, maybe, ref, anywhere, shown, st, eff, penalty, alt, confirmed: null };
   }
 
+  // Escala que se enseña: 4–10 (misma transformación que research/build_scores.py, D(v) = 10 − 0,6·(10 − v)).
+  // Precio y penalizaciones se transforman igual, así que el orden es el mismo que en 0–10.
+  const K = 0.6;
+  const D = v => 10 - K * (10 - v);
   function priceScore(eff) {
-    if (!eff) return 3;
-    return Math.max(2, Math.min(10, 10 - (eff - 400) * 0.009));
+    if (!eff) return D(3);
+    return D(Math.max(2, Math.min(10, 10 - (eff - 400) * 0.009)));
   }
 
   function normWeights(w) {
@@ -147,7 +151,7 @@
 
   function scoreOf(x, nw) {
     const base = CRITERIA.reduce((s, c) => s + (c.k === "precio" ? priceScore(x.pi.eff) : x.p.scores[c.k]) * nw[c.k], 0);
-    return base - x.pi.penalty;
+    return base - K * x.pi.penalty;
   }
 
   function whyOut(x) {
@@ -211,8 +215,8 @@
       ["Precio", priceScore(x.pi.eff)]
     ];
     return `<div class="s-bars">${rows.map(([label, val]) => {
-      const cls = val >= 8.5 ? "high" : val < 7.0 ? "low" : "";
-      const pct = Math.max(8, Math.min(100, val * 10));
+      const cls = val >= 9.1 ? "high" : val < 8.2 ? "low" : "";
+      const pct = Math.max(6, Math.min(100, (val - 4) / 6 * 100)); // la escala va de 4 a 10
       return `<div class="s-bar">
         <span class="s-bar-name">${label}</span>
         <div class="s-bar-track"><div class="s-bar-fill ${cls}" style="width:${pct}%"></div></div>
@@ -409,43 +413,6 @@
     }));
   }
 
-  // ¿Es firme el ganador? Ganadores si cada barra se mueve ±2 (dentro de 0–10).
-  function sensitivity() {
-    const winners = new Set();
-    CRITERIA.forEach(c => [-2, 2].forEach(d => {
-      const w = Object.assign({}, state.weights);
-      w[c.k] = Math.max(0, Math.min(10, w[c.k] + d));
-      const top = compute(w).shown[0];
-      if (top) winners.add(top.p.id);
-    }));
-    return winners;
-  }
-  // ¿Cambia el ganador si las notas estimadas fallan dentro de su margen (±)? Rival al alza, ganador a la baja.
-  function estRivals(shown) {
-    const nw = normWeights(state.weights);
-    const adj = (x, sign) => scoreOf({ p: Object.assign({}, x.p, { scores: Object.fromEntries(Object.entries(x.p.scores).map(([k, v]) => {
-      const w = x.p.ev && x.p.ev.why[k];
-      if (!w || !w.est) return [k, v];
-      // extremos calculados en las unidades del laboratorio (nunca fuera de 0–10)
-      if (w.lo != null && w.hi != null) return [k, sign > 0 ? w.hi : w.lo];
-      return [k, Math.max(0, Math.min(10, v + sign * (w.m || 0)))];
-    })) }), pi: x.pi }, nw);
-    const topLow = adj(shown[0], -1);
-    return shown.slice(1).filter(x => adj(x, 1) > topLow).sort((a, b) => adj(b, 1) - adj(a, 1));
-  }
-  const CRIT_SHORT = { fluidez: "fluidez y años", camara: "cámara", bateria: "batería", pantalla: "pantalla", opinion: "opinión de los análisis", precio: "precio" };
-  // Diferencias de al menos 0,3 entre dos móviles (sin contar precio)
-  function diffs(x, y) {
-    const ks = CRITERIA.filter(c => c.k !== "precio").map(c => c.k);
-    const isEst = (z, k) => z.p.ev && z.p.ev.why[k] && z.p.ev.why[k].est && z.p.ev.why[k].m >= 0.3;
-    const lab = k => CRIT_SHORT[k] + (isEst(x, k) || isEst(y, k) ? " (estimada)" : "");
-    const better = ks.filter(k => x.p.scores[k] - y.p.scores[k] >= 0.3).map(lab);
-    const worse = ks.filter(k => y.p.scores[k] - x.p.scores[k] >= 0.3).map(lab);
-    const ex = x.pi.eff || 1e9, ey = y.pi.eff || 1e9;
-    if (ey - ex >= 30) better.push("precio"); else if (ex - ey >= 30) worse.push("precio");
-    return { better, worse };
-  }
-  const PRICE_NOTE = { hist: " · hay que esperar a que baje", wait: " · mejor esperar una rebaja", restock: " · agotado ahora", check: " · stock sin confirmar" };
   // Mejor compra posible HOY: cada móvil puntuado con su oferta confirmada (con stock, ≤ 800 €), aunque en la lista
   // aparezca con otra oferta más barata pendiente de confirmar.
   function bestBuyableNow(shown, exceptId) {
@@ -458,58 +425,6 @@
       return { p: x.p, pi, s: scoreOf({ p: x.p, pi }, nw) };
     }).filter(Boolean).sort((a, b) => b.s - a.s)[0] || null;
   }
-  // Precio máximo (nuevo, con stock, tienda elegida) al que el ganador sigue por delante del mejor disponible hoy.
-  function winPrice(top, rival) {
-    const nw = normWeights(state.weights);
-    let best = null;
-    for (let P = 400; P <= 1300; P += 1) {
-      if (scoreOf({ p: top.p, pi: { eff: P, penalty: 0 } }, nw) >= rival.s) best = P; else break;
-    }
-    return best;
-  }
-  function conditionHTML(top, shown) {
-    if (top.pi.st === "ok") return "";
-    const nowBest = bestBuyableNow(shown);
-    const rivalNow = bestBuyableNow(shown, top.p.id);
-    const today = top.pi.shown ? ` (hoy ${eur(top.pi.shown.price)})` : "";
-    let cond;
-    if (["hist", "wait", "high"].includes(top.pi.st)) {
-      const wp = rivalNow ? winPrice(top, rivalNow) : null;
-      const lim = Math.min(BUDGET, wp || BUDGET);
-      const hb = histBest(top.p);
-      const goal = top.p.target ? Math.min(BUDGET, top.p.target) : null;
-      const why = wp && wp > BUDGET ? "tu límite; por nota ganaría incluso algo más caro" : wp ? "por encima de eso ya gana el mejor disponible hoy" : "";
-      cond = `si lo encuentras nuevo y con stock a <b>${eur(lim)} o menos</b>${why ? ` (${why})` : ""}. Hoy cuesta ${top.pi.shown ? eur(top.pi.shown.price) : "—"}` +
-        `; ${hb ? `ya bajó a ${eur(hb.price)}${hb.date ? " en " + fdate(hb.date) : ""}` : ""}${goal && goal < lim ? `${hb ? "; " : ""}un buen precio para esperarlo es ${eur(goal)}` : ""}`;
-    } else cond = { restock: "si vuelve a haber stock", check: "si la tienda confirma que hay stock" }[top.pi.st] || "si el precio acompaña";
-    return `<p class="cc-cond"><b>Recomendación condicionada:</b> el ${esc(top.p.name)} gana ${cond}.${nowBest ? (nowBest.p.id === top.p.id
-      ? ` Si no, lo puedes comprar ya con stock confirmado a ${eur(nowBest.pi.shown.price)} (${esc(storeName(nowBest.pi.shown))}; nota ${fmt(nowBest.s)}), y sigue siendo la mejor compra de hoy.`
-      : ` Si no, el mejor disponible hoy es el <button type="button" data-pick="${nowBest.p.id}">${esc(nowBest.p.name)}</button> (${eur(nowBest.pi.shown.price)}, ${fmt(nowBest.s)}).`) : ""}</p>`;
-  }
-  function closeCallHTML(shown) {
-    const top = shown[0];
-    const near = shown.slice(1, 4).filter(x => top.s - x.s < 0.3);
-    const alts = [...sensitivity()].filter(id => id !== top.p.id).map(id => shown.find(x => x.p.id === id)).filter(Boolean);
-    const estAlts = estRivals(shown);
-    const estIds = new Set(estAlts.map(x => x.p.id));
-    const list = [...new Map([...near, ...alts, ...estAlts.slice(0, 2)].map(x => [x.p.id, x])).values()].slice(0, 5);
-    const cond = conditionHTML(top, shown);
-    if (!list.length) return `<div class="close-call firm"><b>${top.pi.st === "ok" ? "Ganador claro" : "Primero con estas barras"}:</b> el ${esc(top.p.name)} sigue primero aunque muevas un poco cualquier barra y aunque las notas estimadas fallen dentro de su margen.${cond}</div>`;
-    const hasEst = y => y.p.ev && Object.values(y.p.ev.why).some(w => w.est && w.m);
-    const second = list[0];
-    const d0 = diffs(top, second);
-    const topTxt = [d0.better.length ? `mejor en ${d0.better.join(", ")}` : "", d0.worse.length ? `peor en ${d0.worse.join(", ")}` : ""].filter(Boolean).join("; ");
-    return `<div class="close-call"><b>Casi empatados:</b> con pequeños cambios en tus barras, o si algún dato estimado falla, podría ganar otro. Esto es lo que los separa:
-      <ul><li><button type="button" data-pick="${top.p.id}">${esc(top.p.name)}</button> · ${fmt(top.s)} — frente al ${esc(second.p.name)}: ${topTxt || "sin diferencias de 0,3 o más"}${PRICE_NOTE[top.pi.st] || ""}</li>
-      ${list.map(x => {
-        const d = diffs(x, top);
-        const txt = [d.better.length ? `mejor en ${d.better.join(", ")}` : "", d.worse.length ? `peor en ${d.worse.join(", ")}` : ""].filter(Boolean).join("; ") || "sin diferencias de 0,3 o más";
-        const estNote = estIds.has(x.p.id) && !near.includes(x) && !alts.includes(x)
-          ? (hasEst(x) ? " · podría ganar si sus datos estimados resultan mejores de lo calculado" : ` · podría ganar si los datos estimados del ${esc(top.p.name)} resultan peores`) : "";
-        return `<li><button type="button" data-pick="${x.p.id}">${esc(x.p.name)}</button> · ${fmt(x.s)} — frente al ${esc(top.p.name)}: ${txt}${estNote}${PRICE_NOTE[x.pi.st] || ""}</li>`;
-      }).join("")}</ul>${cond}</div>`;
-  }
-
   function renderResults() {
     const { shown } = compute();
     if (!shown.length) {
@@ -532,14 +447,13 @@
 
     resultsEl.innerHTML = `
       <div class="gallery-head">
-        <span class="gallery-title">Mejores opciones según tus barras</span>
+        <h2 class="gallery-title">Tus mejores opciones</h2>
         <span class="gallery-count">${shown.length} de ${PHONES.length} móviles</span>
       </div>
-      ${closeCallHTML(shown)}
 
       <div class="gallery">
         ${topGallery.map((x, idx) => `<button class="g-card ${x.p.id === active.p.id ? "active" : ""}" type="button" data-pick="${x.p.id}">
-          <span class="g-rank">${idx === 0 ? "Top 1 · Tu mejor opción" : `Puesto ${idx + 1}`}</span>
+          <span class="g-rank" aria-label="Puesto ${idx + 1}">${idx + 1}</span>
           ${x.p.img ? `<img src="${x.p.img}" alt="${esc(x.p.name)}" />` : ""}
           <div class="g-name">${esc(x.p.name)}</div>
           <div class="g-score">${fmt(x.s)} <span>/ 10</span></div>
@@ -555,12 +469,10 @@
               ${active.p.img ? `<img src="${active.p.img}" alt="${esc(active.p.name)}" />` : ""}
               <div class="d-score"><b>${fmt(active.s)}</b>/ 10</div>
             </div>
-            ${scoreBarsHTML(active)}
           </div>
           <div>
-            <div class="d-eyebrow">${activeRank === 1 ? "Tu mejor opción" : `Puesto ${activeRank} de ${shown.length}`}</div>
             <h2 class="d-name">${esc(active.p.name)}</h2>
-            <div class="d-variant">${esc(active.p.variant)}</div>
+            <div class="d-variant">${esc(active.p.variant)} · ${activeRank === 1 ? "tu mejor opción" : `puesto ${activeRank} de ${shown.length}`}</div>
             <p class="d-why">${esc(active.p.why)}</p>
             <div class="d-facts">
               <div>
@@ -573,8 +485,13 @@
               </div>
             </div>
             <p class="d-advice">${shortAdvice(active)}</p>
-            ${o && o.url ? `<a class="btn-cta" href="${esc(o.url)}" target="_blank" rel="noopener">Ver en tienda ↗</a>` : ""}
+            ${o && o.url ? `<a class="btn-cta" href="${esc(o.url)}" target="_blank" rel="noopener">Ver en tienda <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>` : ""}
           </div>
+        </div>
+
+        <div class="d-scores">
+          <h3>Notas por apartado <span>(sobre 10)</span></h3>
+          ${scoreBarsHTML(active)}
         </div>
 
         <div class="d-pc">
@@ -632,8 +549,8 @@
         <summary>Cómo se calcula cada nota</summary>
         <ul class="ev-list">${((window.EVIDENCE_META || {}).scales || []).map(([k, t]) => `<li><b>${esc(k)}</b><span>${esc(t)}</span></li>`).join("")}
           ${(() => { const m = (window.EVIDENCE_META || {}).measured || []; return m.length ? `<li><b>Datos medidos que se usan</b><span>Notebookcheck v8, cámara y rendimiento en apps: ${m.map(r => `${link(r[3], r[0])} ${r[1] != null ? r[1] + " %" : "—"} / ${r[2] != null ? r[2] + " %" : "—"}`).join(" · ")}</span></li>` : ""; })()}
-          <li><b>Precio</b><span>Precio más bajo de hoy en las tiendas elegidas, con envío y sin cupones ni financiación (400 € = 10; cada 100 € más resta 0,9). Si toca esperar, cuenta el precio objetivo y resta un poco por el riesgo de que no baje.</span></li>
-          <li><b>Nota final</b><span>Media de las seis notas con el peso de tus barras. «Estimada» = ese laboratorio no lo midió; lleva margen (±) y arriba se avisa si el ganador cambiaría dentro de él.</span></li>
+          <li><b>Precio</b><span>Precio más bajo de hoy en las tiendas elegidas, con envío y sin cupones ni financiación (400 € = 10; 800 € ≈ 7,8). Si toca esperar, cuenta el precio objetivo y resta un poco por el riesgo de que no baje.</span></li>
+          <li><b>Nota final</b><span>Media de las seis notas con el peso de tus barras. «Estimada» = ese laboratorio no lo midió; se da su rango posible.</span></li>
         </ul>
       </details>
     `;

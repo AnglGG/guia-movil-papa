@@ -2,11 +2,11 @@
 window.EVIDENCE = {
  "s25plus": {
   "scores": {
-   "fluidez": 9.4,
-   "camara": 8.0,
-   "bateria": 6.3,
-   "pantalla": 7.7,
-   "opinion": 7.9
+   "fluidez": 9.64,
+   "camara": 8.8,
+   "bateria": 7.78,
+   "pantalla": 8.62,
+   "opinion": 8.74
   },
   "why": {
    "bateria": {
@@ -29,7 +29,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,70\" (8,3 por tamaño); 1.449 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,70\" (9,0 por tamaño); 1.449 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -41,7 +41,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -57,7 +57,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2032 (8,8); rendimiento en apps 100 % (Notebookcheck v8)",
+    "t": "parches de seguridad hasta 2032 (9,2); rendimiento en apps 100 % (Notebookcheck v8)",
     "src": [
      {
       "l": "Soporte oficial",
@@ -69,17 +69,17 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
    "opinion": {
-    "t": "13 piezas de 13 medios: 9 a favor, 2 con reservas, 2 en contra; postura media 7,7 sobre 10; nota media 8,0/10 en los 10 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 7,7 a 8,1",
+    "t": "13 piezas de 13 medios: 9 a favor, 2 con reservas, 2 en contra; postura media 7,7 sobre 10; nota media 8,0/10 en los 10 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 8,6 a 8,8",
     "src": [],
     "est": true,
-    "m": 0.19,
-    "lo": 7.67,
-    "hi": 8.05,
+    "m": 0.12,
+    "lo": 8.6,
+    "hi": 8.83,
     "unv": 1
    }
   },
@@ -280,11 +280,11 @@ window.EVIDENCE = {
  },
  "s25ultra": {
   "scores": {
-   "fluidez": 9.4,
-   "camara": 9.0,
-   "bateria": 6.5,
-   "pantalla": 8.4,
-   "opinion": 8.0
+   "fluidez": 9.64,
+   "camara": 9.4,
+   "bateria": 7.9,
+   "pantalla": 9.04,
+   "opinion": 8.8
   },
   "why": {
    "bateria": {
@@ -311,7 +311,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -331,7 +331,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2032 (8,8); rendimiento en apps 100 % (Notebookcheck v8)",
+    "t": "parches de seguridad hasta 2032 (9,2); rendimiento en apps 100 % (Notebookcheck v8)",
     "src": [
      {
       "l": "Soporte oficial",
@@ -343,7 +343,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -352,8 +352,8 @@ window.EVIDENCE = {
     "src": [],
     "est": false,
     "m": 0.0,
-    "lo": 8.05,
-    "hi": 8.05,
+    "lo": 8.83,
+    "hi": 8.83,
     "unv": 0
    }
   },
@@ -615,11 +615,11 @@ window.EVIDENCE = {
  },
  "s24ultra": {
   "scores": {
-   "fluidez": 8.8,
-   "camara": 9.0,
-   "bateria": 6.1,
-   "pantalla": 8.1,
-   "opinion": 8.4
+   "fluidez": 9.28,
+   "camara": 9.4,
+   "bateria": 7.66,
+   "pantalla": 8.86,
+   "opinion": 9.04
   },
   "why": {
    "bateria": {
@@ -642,7 +642,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,80\" (9,2 por tamaño); 1.447 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,80\" (9,5 por tamaño); 1.447 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -654,7 +654,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -671,12 +671,12 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.33,
-    "lo": 7.67,
+    "m": 0.8,
+    "lo": 8.6,
     "hi": 10.0
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2031 (7,5); rendimiento en apps sin medir en Notebookcheck v8: se copia el 100 % del Galaxy S25 Ultra, su hermano medido. Margen ± 8 puntos, empírico: al probar la regla con hermanos medidos los dos (Galaxy S26 → Galaxy S26+: 0, Galaxy S25+ → Galaxy S25 Ultra: 0, Galaxy S25 FE → Galaxy S26 FE: 1, Xiaomi 15T Pro → Xiaomi 17T Pro: 8) y, por prudencia, con todos los hermanos medidos, el mayor error fue ese. Snapdragon 8 Gen 3, la generación anterior al chip del S25 Ultra",
+    "t": "parches de seguridad hasta 2031 (8,5); rendimiento en apps sin medir en Notebookcheck v8: se copia el 100 % del Galaxy S25 Ultra, su hermano medido. Margen ± 8 puntos, empírico: al probar la regla con hermanos medidos los dos (Galaxy S26 → Galaxy S26+: 0, Galaxy S25+ → Galaxy S25 Ultra: 0, Galaxy S25 FE → Galaxy S26 FE: 1, Xiaomi 15T Pro → Xiaomi 17T Pro: 8) y, por prudencia, con todos los hermanos medidos, el mayor error fue ese. Snapdragon 8 Gen 3, la generación anterior al chip del S25 Ultra",
     "src": [
      {
       "l": "Soporte oficial",
@@ -688,17 +688,17 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 0.8,
-    "lo": 7.95,
-    "hi": 8.75
+    "m": 0.48,
+    "lo": 8.77,
+    "hi": 9.25
    },
    "opinion": {
     "t": "11 piezas de 11 medios: 6 a favor, 5 con reservas, 0 en contra; postura media 7,7 sobre 10; nota media 9,0/10 en los 7 que dan nota",
     "src": [],
     "est": false,
     "m": 0.0,
-    "lo": 8.37,
-    "hi": 8.37,
+    "lo": 9.02,
+    "hi": 9.02,
     "unv": 0
    }
   },
@@ -885,11 +885,11 @@ window.EVIDENCE = {
  },
  "s24plus": {
   "scores": {
-   "fluidez": 7.8,
-   "camara": 8.0,
-   "bateria": 5.6,
-   "pantalla": 7.7,
-   "opinion": 8.5
+   "fluidez": 8.68,
+   "camara": 8.8,
+   "bateria": 7.36,
+   "pantalla": 8.62,
+   "opinion": 9.1
   },
   "why": {
    "bateria": {
@@ -908,7 +908,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,70\" (8,3 por tamaño); 1.452 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,70\" (9,0 por tamaño); 1.452 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -916,7 +916,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -933,12 +933,12 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.33,
-    "lo": 6.67,
-    "hi": 9.33
+    "m": 0.8,
+    "lo": 8.0,
+    "hi": 9.6
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2031 (7,5); rendimiento en apps sin medir en Notebookcheck v8: se copia el 90 % del Galaxy S25 FE, su hermano medido. Margen ± 8 puntos, empírico: al probar la regla con hermanos medidos los dos (Galaxy S26 → Galaxy S26+: 0, Galaxy S25+ → Galaxy S25 Ultra: 0, Galaxy S25 FE → Galaxy S26 FE: 1, Xiaomi 15T Pro → Xiaomi 17T Pro: 8) y, por prudencia, con todos los hermanos medidos, el mayor error fue ese. Mismo chip Exynos 2400 que el S25 FE",
+    "t": "parches de seguridad hasta 2031 (8,5); rendimiento en apps sin medir en Notebookcheck v8: se copia el 90 % del Galaxy S25 FE, su hermano medido. Margen ± 8 puntos, empírico: al probar la regla con hermanos medidos los dos (Galaxy S26 → Galaxy S26+: 0, Galaxy S25+ → Galaxy S25 Ultra: 0, Galaxy S25 FE → Galaxy S26 FE: 1, Xiaomi 15T Pro → Xiaomi 17T Pro: 8) y, por prudencia, con todos los hermanos medidos, el mayor error fue ese. Mismo chip Exynos 2400 que el S25 FE",
     "src": [
      {
       "l": "Soporte oficial",
@@ -950,17 +950,17 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 0.8,
-    "lo": 6.95,
-    "hi": 8.55
+    "m": 0.48,
+    "lo": 8.17,
+    "hi": 9.13
    },
    "opinion": {
     "t": "10 piezas de 10 medios: 7 a favor, 3 con reservas, 0 en contra; postura media 8,5 sobre 10; nota media 8,4/10 en los 6 que dan nota",
     "src": [],
     "est": false,
     "m": 0.0,
-    "lo": 8.46,
-    "hi": 8.46,
+    "lo": 9.07,
+    "hi": 9.07,
     "unv": 0
    }
   },
@@ -1125,11 +1125,11 @@ window.EVIDENCE = {
  },
  "a57": {
   "scores": {
-   "fluidez": 7.2,
-   "camara": 5.0,
-   "bateria": 6.1,
-   "pantalla": 7.3,
-   "opinion": 5.3
+   "fluidez": 8.32,
+   "camara": 7.0,
+   "bateria": 7.66,
+   "pantalla": 8.38,
+   "opinion": 7.18
   },
   "why": {
    "bateria": {
@@ -1148,7 +1148,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,70\" (8,3 por tamaño); GSMArena no midió el brillo; Notebookcheck midió 1.134 nits (pantalla entera en blanco), que equivale a unos 1.281 nits de GSMArena ± 220 (intervalo del 95 % de la traducción hecha con los 11 móviles que miden ambos, r = 0,77)",
+    "t": "6,70\" (9,0 por tamaño); GSMArena no midió el brillo; Notebookcheck midió 1.134 nits (pantalla entera en blanco), que equivale a unos 1.281 nits de GSMArena ± 220 (intervalo del 95 % de la traducción hecha con los 11 móviles que miden ambos, r = 0,77)",
     "src": [
      {
       "l": "Notebookcheck",
@@ -1156,9 +1156,9 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 0.5,
-    "lo": 6.8,
-    "hi": 7.8
+    "m": 0.3,
+    "lo": 8.08,
+    "hi": 8.68
    },
    "camara": {
     "t": "75 % en cámara (Notebookcheck v8). Cámara en general: el zoom para paisaje, en los análisis",
@@ -1172,7 +1172,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2032 (8,8); rendimiento en apps 78 % (Notebookcheck v8)",
+    "t": "parches de seguridad hasta 2032 (9,2); rendimiento en apps 78 % (Notebookcheck v8)",
     "src": [
      {
       "l": "Soporte oficial",
@@ -1184,17 +1184,17 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
    "opinion": {
-    "t": "13 piezas de 13 medios: 2 a favor, 5 con reservas, 6 en contra; postura media 3,5 sobre 10; nota media 7,2/10 en los 6 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 5,2 a 5,5",
+    "t": "13 piezas de 13 medios: 2 a favor, 5 con reservas, 6 en contra; postura media 3,5 sobre 10; nota media 7,2/10 en los 6 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 7,1 a 7,3",
     "src": [],
     "est": true,
-    "m": 0.19,
-    "lo": 5.16,
-    "hi": 5.54,
+    "m": 0.12,
+    "lo": 7.09,
+    "hi": 7.32,
     "unv": 1
    }
   },
@@ -1394,11 +1394,11 @@ window.EVIDENCE = {
  },
  "s26": {
   "scores": {
-   "fluidez": 9.8,
-   "camara": 7.3,
-   "bateria": 6.7,
-   "pantalla": 5.9,
-   "opinion": 6.5
+   "fluidez": 9.88,
+   "camara": 8.38,
+   "bateria": 8.02,
+   "pantalla": 7.54,
+   "opinion": 7.9
   },
   "why": {
    "bateria": {
@@ -1417,7 +1417,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,30\" (5,0 por tamaño); 1.383 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,30\" (7,0 por tamaño); 1.383 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -1425,7 +1425,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -1457,17 +1457,17 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
    "opinion": {
-    "t": "11 piezas de 11 medios: 4 a favor, 3 con reservas, 4 en contra; postura media 5,0 sobre 10; nota media 7,9/10 en los 5 que dan nota. 2 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 6,5 a 7,4",
+    "t": "11 piezas de 11 medios: 4 a favor, 3 con reservas, 4 en contra; postura media 5,0 sobre 10; nota media 7,9/10 en los 5 que dan nota. 2 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 7,9 a 8,4",
     "src": [],
     "est": true,
-    "m": 0.45,
-    "lo": 6.47,
-    "hi": 7.38,
+    "m": 0.27,
+    "lo": 7.88,
+    "hi": 8.43,
     "unv": 2
    }
   },
@@ -1659,11 +1659,11 @@ window.EVIDENCE = {
  },
  "s26plus": {
   "scores": {
-   "fluidez": 9.8,
-   "camara": 7.7,
-   "bateria": 7.1,
-   "pantalla": 7.8,
-   "opinion": 6.2
+   "fluidez": 9.88,
+   "camara": 8.62,
+   "bateria": 8.26,
+   "pantalla": 8.68,
+   "opinion": 7.72
   },
   "why": {
    "bateria": {
@@ -1682,7 +1682,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,70\" (8,3 por tamaño); 1.498 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,70\" (9,0 por tamaño); 1.498 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -1690,7 +1690,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -1718,17 +1718,17 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
    "opinion": {
-    "t": "15 piezas de 15 medios: 4 a favor, 5 con reservas, 6 en contra; postura media 4,3 sobre 10; nota media 8,0/10 en los 9 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 6,0 a 6,3",
+    "t": "15 piezas de 15 medios: 4 a favor, 5 con reservas, 6 en contra; postura media 4,3 sobre 10; nota media 8,0/10 en los 9 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 7,6 a 7,8",
     "src": [],
     "est": true,
-    "m": 0.17,
-    "lo": 5.98,
-    "hi": 6.32,
+    "m": 0.1,
+    "lo": 7.59,
+    "hi": 7.79,
     "unv": 1
    }
   },
@@ -1968,11 +1968,11 @@ window.EVIDENCE = {
  },
  "s26fe": {
   "scores": {
-   "fluidez": 8.9,
-   "camara": 6.3,
-   "bateria": 6.5,
-   "pantalla": 7.3,
-   "opinion": 6.2
+   "fluidez": 9.34,
+   "camara": 7.78,
+   "bateria": 7.9,
+   "pantalla": 8.38,
+   "opinion": 7.72
   },
   "why": {
    "bateria": {
@@ -1991,7 +1991,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,70\" (8,3 por tamaño); 1.268 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,70\" (9,0 por tamaño); 1.268 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -1999,7 +1999,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -2027,17 +2027,17 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
    "opinion": {
-    "t": "18 piezas de 18 medios: 5 a favor, 6 con reservas, 7 en contra; postura media 4,4 sobre 10; nota media 8,0/10 en los 6 que dan nota. 4 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 5,9 a 7,0",
+    "t": "18 piezas de 18 medios: 5 a favor, 6 con reservas, 7 en contra; postura media 4,4 sobre 10; nota media 8,0/10 en los 6 que dan nota. 4 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 7,6 a 8,2",
     "src": [],
     "est": true,
-    "m": 0.56,
-    "lo": 5.93,
-    "hi": 7.04,
+    "m": 0.33,
+    "lo": 7.56,
+    "hi": 8.22,
     "unv": 4
    }
   },
@@ -2303,11 +2303,11 @@ window.EVIDENCE = {
  },
  "s25fe": {
   "scores": {
-   "fluidez": 8.4,
-   "camara": 7.3,
-   "bateria": 5.4,
-   "pantalla": 7.2,
-   "opinion": 6.1
+   "fluidez": 9.04,
+   "camara": 8.38,
+   "bateria": 7.24,
+   "pantalla": 8.32,
+   "opinion": 7.66
   },
   "why": {
    "bateria": {
@@ -2326,7 +2326,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,70\" (8,3 por tamaño); 1.247 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,70\" (9,0 por tamaño); 1.247 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -2334,7 +2334,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -2354,7 +2354,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2032 (8,8); rendimiento en apps 90 % (Notebookcheck v8)",
+    "t": "parches de seguridad hasta 2032 (9,2); rendimiento en apps 90 % (Notebookcheck v8)",
     "src": [
      {
       "l": "Soporte oficial",
@@ -2366,17 +2366,17 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
    "opinion": {
-    "t": "17 piezas de 17 medios: 4 a favor, 6 con reservas, 7 en contra; postura media 4,1 sobre 10; nota media 8,2/10 en los 5 que dan nota. 4 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 5,7 a 6,9",
+    "t": "17 piezas de 17 medios: 4 a favor, 6 con reservas, 7 en contra; postura media 4,1 sobre 10; nota media 8,2/10 en los 5 que dan nota. 4 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 7,4 a 8,1",
     "src": [],
     "est": true,
-    "m": 0.59,
-    "lo": 5.7,
-    "hi": 6.87,
+    "m": 0.35,
+    "lo": 7.42,
+    "hi": 8.12,
     "unv": 4
    }
   },
@@ -2635,11 +2635,11 @@ window.EVIDENCE = {
  },
  "xiaomi17tpro": {
   "scores": {
-   "fluidez": 7.1,
-   "camara": 7.0,
-   "bateria": 9.1,
-   "pantalla": 7.4,
-   "opinion": 8.2
+   "fluidez": 8.26,
+   "camara": 8.2,
+   "bateria": 9.46,
+   "pantalla": 8.44,
+   "opinion": 8.92
   },
   "why": {
    "bateria": {
@@ -2658,7 +2658,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,83\" (9,4 por tamaño); 1.069 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,83\" (9,6 por tamaño); 1.069 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -2666,7 +2666,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -2682,7 +2682,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2032 (8,8); rendimiento en apps 77 % (Notebookcheck v8)",
+    "t": "parches de seguridad hasta 2032 (9,2); rendimiento en apps 77 % (Notebookcheck v8)",
     "src": [
      {
       "l": "Soporte oficial",
@@ -2694,17 +2694,17 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
    "opinion": {
-    "t": "14 piezas de 14 medios: 9 a favor, 5 con reservas, 0 en contra; postura media 8,2 sobre 10; nota media 8,2/10 en los 7 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 8,0 a 8,4",
+    "t": "14 piezas de 14 medios: 9 a favor, 5 con reservas, 0 en contra; postura media 8,2 sobre 10; nota media 8,2/10 en los 7 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 8,8 a 9,0",
     "src": [],
     "est": true,
-    "m": 0.18,
-    "lo": 8.01,
-    "hi": 8.37,
+    "m": 0.11,
+    "lo": 8.81,
+    "hi": 9.02,
     "unv": 1
    }
   },
@@ -2937,11 +2937,11 @@ window.EVIDENCE = {
  },
  "xiaomi15tpro": {
   "scores": {
-   "fluidez": 7.2,
-   "camara": 8.3,
-   "bateria": 7.1,
-   "pantalla": 8.2,
-   "opinion": 8.1
+   "fluidez": 8.32,
+   "camara": 8.98,
+   "bateria": 8.26,
+   "pantalla": 8.92,
+   "opinion": 8.86
   },
   "why": {
    "bateria": {
@@ -2960,7 +2960,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,83\" (9,4 por tamaño); 1.419 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,83\" (9,6 por tamaño); 1.419 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -2968,7 +2968,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -2988,7 +2988,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2031 (7,5); rendimiento en apps 85 % (Notebookcheck v8)",
+    "t": "parches de seguridad hasta 2031 (8,5); rendimiento en apps 85 % (Notebookcheck v8)",
     "src": [
      {
       "l": "Soporte oficial",
@@ -3000,7 +3000,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -3009,8 +3009,8 @@ window.EVIDENCE = {
     "src": [],
     "est": false,
     "m": 0.0,
-    "lo": 8.15,
-    "hi": 8.15,
+    "lo": 8.89,
+    "hi": 8.89,
     "unv": 0
    }
   },
@@ -3197,11 +3197,11 @@ window.EVIDENCE = {
  },
  "xiaomi15": {
   "scores": {
-   "fluidez": 8.2,
-   "camara": 7.8,
-   "bateria": 7.1,
-   "pantalla": 6.4,
-   "opinion": 7.4
+   "fluidez": 8.92,
+   "camara": 8.68,
+   "bateria": 8.26,
+   "pantalla": 7.84,
+   "opinion": 8.44
   },
   "why": {
    "bateria": {
@@ -3216,7 +3216,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,36\" (5,5 por tamaño); 1.517 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,36\" (7,3 por tamaño); 1.517 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -3224,7 +3224,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -3237,12 +3237,12 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.5,
-    "lo": 6.33,
-    "hi": 9.33
+    "m": 0.9,
+    "lo": 7.8,
+    "hi": 9.6
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2031 (7,5); rendimiento en apps sin medir en Notebookcheck v8: no hay ningún hermano medido con el mismo hardware, así que se usa la mediana de los gama alta medidos (94 %) con margen ± 17 (la mayor distancia de un gama alta medido a esa mediana). Los Xiaomi medidos llevan otro fabricante de chip (MediaTek)",
+    "t": "parches de seguridad hasta 2031 (8,5); rendimiento en apps sin medir en Notebookcheck v8: no hay ningún hermano medido con el mismo hardware, así que se usa la mediana de los gama alta medidos (94 %) con margen ± 17 (la mayor distancia de un gama alta medido a esa mediana). Los Xiaomi medidos llevan otro fabricante de chip (MediaTek)",
     "src": [
      {
       "l": "Soporte (según gsmarena.com; sin página oficial con fecha)",
@@ -3250,17 +3250,17 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.7,
-    "lo": 6.45,
-    "hi": 8.75
+    "m": 1.02,
+    "lo": 7.87,
+    "hi": 9.25
    },
    "opinion": {
-    "t": "8 piezas de 8 medios: 4 a favor, 3 con reservas, 1 en contra; postura media 6,9 sobre 10; nota media 7,8/10 en los 6 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 7,0 a 7,7",
+    "t": "8 piezas de 8 medios: 4 a favor, 3 con reservas, 1 en contra; postura media 6,9 sobre 10; nota media 7,8/10 en los 6 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 8,2 a 8,6",
     "src": [],
     "est": true,
-    "m": 0.31,
-    "lo": 7.04,
-    "hi": 7.67,
+    "m": 0.19,
+    "lo": 8.22,
+    "hi": 8.6,
     "unv": 1
    }
   },
@@ -3411,11 +3411,11 @@ window.EVIDENCE = {
  },
  "xiaomi17": {
   "scores": {
-   "fluidez": 8.8,
-   "camara": 7.8,
-   "bateria": 8.9,
-   "pantalla": 5.2,
-   "opinion": 7.4
+   "fluidez": 9.28,
+   "camara": 8.68,
+   "bateria": 9.34,
+   "pantalla": 7.12,
+   "opinion": 8.44
   },
   "why": {
    "bateria": {
@@ -3430,7 +3430,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,30\" (5,0 por tamaño); 1.087 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,30\" (7,0 por tamaño); 1.087 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -3438,7 +3438,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -3451,12 +3451,12 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.5,
-    "lo": 6.33,
-    "hi": 9.33
+    "m": 0.9,
+    "lo": 7.8,
+    "hi": 9.6
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2032 (8,8); rendimiento en apps sin medir en Notebookcheck v8: no hay ningún hermano medido con el mismo hardware, así que se usa la mediana de los gama alta medidos (94 %) con margen ± 17 (la mayor distancia de un gama alta medido a esa mediana). Los Xiaomi medidos llevan otro fabricante de chip (MediaTek)",
+    "t": "parches de seguridad hasta 2032 (9,2); rendimiento en apps sin medir en Notebookcheck v8: no hay ningún hermano medido con el mismo hardware, así que se usa la mediana de los gama alta medidos (94 %) con margen ± 17 (la mayor distancia de un gama alta medido a esa mediana). Los Xiaomi medidos llevan otro fabricante de chip (MediaTek)",
     "src": [
      {
       "l": "Soporte oficial",
@@ -3464,17 +3464,17 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.7,
-    "lo": 7.08,
-    "hi": 9.38
+    "m": 1.02,
+    "lo": 8.25,
+    "hi": 9.62
    },
    "opinion": {
     "t": "7 piezas de 7 medios: 2 a favor, 5 con reservas, 0 en contra; postura media 6,4 sobre 10; nota media 8,3/10 en los 6 que dan nota",
     "src": [],
     "est": false,
     "m": 0.0,
-    "lo": 7.36,
-    "hi": 7.36,
+    "lo": 8.42,
+    "hi": 8.42,
     "unv": 0
    }
   },
@@ -3613,11 +3613,11 @@ window.EVIDENCE = {
  },
  "honormagic7pro": {
   "scores": {
-   "fluidez": 9.3,
-   "camara": 9.0,
-   "bateria": 6.1,
-   "pantalla": 8.3,
-   "opinion": 7.8
+   "fluidez": 9.58,
+   "camara": 9.4,
+   "bateria": 7.66,
+   "pantalla": 8.98,
+   "opinion": 8.68
   },
   "why": {
    "bateria": {
@@ -3636,7 +3636,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,80\" (9,2 por tamaño); 1.521 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,80\" (9,5 por tamaño); 1.521 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -3644,7 +3644,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -3664,7 +3664,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2032 (8,8); rendimiento en apps 99 % (Notebookcheck v8)",
+    "t": "parches de seguridad hasta 2032 (9,2); rendimiento en apps 99 % (Notebookcheck v8)",
     "src": [
      {
       "l": "Soporte oficial",
@@ -3676,7 +3676,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -3685,8 +3685,8 @@ window.EVIDENCE = {
     "src": [],
     "est": false,
     "m": 0.0,
-    "lo": 7.8,
-    "hi": 7.8,
+    "lo": 8.68,
+    "hi": 8.68,
     "unv": 0
    }
   },
@@ -3879,11 +3879,11 @@ window.EVIDENCE = {
  },
  "pixel10": {
   "scores": {
-   "fluidez": 8.1,
-   "camara": 7.8,
-   "bateria": 5.4,
-   "pantalla": 7.3,
-   "opinion": 6.8
+   "fluidez": 8.86,
+   "camara": 8.68,
+   "bateria": 7.24,
+   "pantalla": 8.38,
+   "opinion": 8.08
   },
   "why": {
    "bateria": {
@@ -3898,7 +3898,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,30\" (5,0 por tamaño); 2.030 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,30\" (7,0 por tamaño); 2.030 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -3906,7 +3906,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -3919,12 +3919,12 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.5,
-    "lo": 6.33,
-    "hi": 9.33
+    "m": 0.9,
+    "lo": 7.8,
+    "hi": 9.6
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2032 (8,8); rendimiento en apps sin medir en Notebookcheck v8: se copia el 87 % del Pixel 10 Pro, su hermano medido. Margen ± 8 puntos, empírico: al probar la regla con hermanos medidos los dos (Galaxy S26 → Galaxy S26+: 0, Galaxy S25+ → Galaxy S25 Ultra: 0, Galaxy S25 FE → Galaxy S26 FE: 1, Xiaomi 15T Pro → Xiaomi 17T Pro: 8) y, por prudencia, con todos los hermanos medidos, el mayor error fue ese. Mismo chip Tensor G5",
+    "t": "parches de seguridad hasta 2032 (9,2); rendimiento en apps sin medir en Notebookcheck v8: se copia el 87 % del Pixel 10 Pro, su hermano medido. Margen ± 8 puntos, empírico: al probar la regla con hermanos medidos los dos (Galaxy S26 → Galaxy S26+: 0, Galaxy S25+ → Galaxy S25 Ultra: 0, Galaxy S25 FE → Galaxy S26 FE: 1, Xiaomi 15T Pro → Xiaomi 17T Pro: 8) y, por prudencia, con todos los hermanos medidos, el mayor error fue ese. Mismo chip Tensor G5",
     "src": [
      {
       "l": "Soporte oficial",
@@ -3936,17 +3936,17 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 0.8,
-    "lo": 7.28,
-    "hi": 8.88
+    "m": 0.48,
+    "lo": 8.37,
+    "hi": 9.32
    },
    "opinion": {
-    "t": "11 piezas de 11 medios: 3 a favor, 6 con reservas, 2 en contra; postura media 5,5 sobre 10; nota media 8,1/10 en los 3 que dan nota. 3 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 6,5 a 7,9",
+    "t": "11 piezas de 11 medios: 3 a favor, 6 con reservas, 2 en contra; postura media 5,5 sobre 10; nota media 8,1/10 en los 3 que dan nota. 3 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 7,9 a 8,7",
     "src": [],
     "est": true,
-    "m": 0.68,
-    "lo": 6.53,
-    "hi": 7.9,
+    "m": 0.41,
+    "lo": 7.92,
+    "hi": 8.74,
     "unv": 3
    }
   },
@@ -4143,11 +4143,11 @@ window.EVIDENCE = {
  },
  "pixel10pro": {
   "scores": {
-   "fluidez": 8.1,
-   "camara": 8.7,
-   "bateria": 5.4,
-   "pantalla": 7.2,
-   "opinion": 7.7
+   "fluidez": 8.86,
+   "camara": 9.22,
+   "bateria": 7.24,
+   "pantalla": 8.32,
+   "opinion": 8.62
   },
   "why": {
    "bateria": {
@@ -4166,7 +4166,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,30\" (5,0 por tamaño); GSMArena no midió el brillo; Notebookcheck midió 2.198 nits (pantalla entera en blanco), que equivale a unos 1.946 nits de GSMArena ± 410 (intervalo del 95 % de la traducción hecha con los 11 móviles que miden ambos, r = 0,77). Ojo: 2.198 nits está fuera del rango de esos móviles (1.060–1.609), así que la cifra es muy incierta",
+    "t": "6,30\" (7,0 por tamaño); GSMArena no midió el brillo; Notebookcheck midió 2.198 nits (pantalla entera en blanco), que equivale a unos 1.946 nits de GSMArena ± 410 (intervalo del 95 % de la traducción hecha con los 11 móviles que miden ambos, r = 0,77). Ojo: 2.198 nits está fuera del rango de esos móviles (1.060–1.609), así que la cifra es muy incierta",
     "src": [
      {
       "l": "Notebookcheck",
@@ -4174,9 +4174,9 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 0.93,
-    "lo": 6.22,
-    "hi": 7.5
+    "m": 0.56,
+    "lo": 7.73,
+    "hi": 8.5
    },
    "camara": {
     "t": "86 % en cámara (Notebookcheck v8). Cámara en general: el zoom para paisaje, en los análisis",
@@ -4190,7 +4190,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2032 (8,8); rendimiento en apps 87 % (Notebookcheck v8)",
+    "t": "parches de seguridad hasta 2032 (9,2); rendimiento en apps 87 % (Notebookcheck v8)",
     "src": [
      {
       "l": "Soporte oficial",
@@ -4202,17 +4202,17 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
    "opinion": {
-    "t": "10 piezas de 10 medios: 4 a favor, 5 con reservas, 1 en contra; postura media 6,5 sobre 10; nota media 8,9/10 en los 2 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 7,5 a 8,0",
+    "t": "10 piezas de 10 medios: 4 a favor, 5 con reservas, 1 en contra; postura media 6,5 sobre 10; nota media 8,9/10 en los 2 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 8,5 a 8,8",
     "src": [],
     "est": true,
-    "m": 0.25,
-    "lo": 7.47,
-    "hi": 7.97,
+    "m": 0.15,
+    "lo": 8.48,
+    "hi": 8.79,
     "unv": 1
    }
   },
@@ -4397,11 +4397,11 @@ window.EVIDENCE = {
  },
  "pixel11": {
   "scores": {
-   "fluidez": 8.7,
-   "camara": 7.8,
-   "bateria": 6.8,
-   "pantalla": 6.2,
-   "opinion": 8.0
+   "fluidez": 9.22,
+   "camara": 8.68,
+   "bateria": 8.08,
+   "pantalla": 7.72,
+   "opinion": 8.8
   },
   "why": {
    "bateria": {
@@ -4416,12 +4416,12 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,30\" (5,0 por tamaño); sin medición de brillo en ningún laboratorio: se le pone un brillo medio (7,5 ± 2,5 en esa mitad)",
+    "t": "6,30\" (7,0 por tamaño); sin medición de brillo en ningún laboratorio: se le pone un brillo medio (7,5 ± 2,5 en esa mitad)",
     "src": [],
     "est": true,
-    "m": 1.25,
-    "lo": 5.0,
-    "hi": 7.5
+    "m": 0.75,
+    "lo": 7.0,
+    "hi": 8.5
    },
    "camara": {
     "t": "Notebookcheck v8 no la midió: no hay ningún hermano medido con el mismo hardware, así que se usa la mediana de los gama alta medidos (84 %) con margen ± 4 (la mayor distancia de un gama alta medido a esa mediana). No hay ningún Pixel 11 medido, y el Pixel 10 Pro (86 %) es de otra gama. DXOMARK le da 154, pero su versión de protocolo no está confirmada: no se usa",
@@ -4432,9 +4432,9 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.5,
-    "lo": 6.33,
-    "hi": 9.33
+    "m": 0.9,
+    "lo": 7.8,
+    "hi": 9.6
    },
    "fluidez": {
     "t": "parches de seguridad hasta 2033 (10,0); rendimiento en apps sin medir en Notebookcheck v8: se copia el 87 % del Pixel 10 Pro, su hermano medido. Margen ± 8 puntos, empírico: al probar la regla con hermanos medidos los dos (Galaxy S26 → Galaxy S26+: 0, Galaxy S25+ → Galaxy S25 Ultra: 0, Galaxy S25 FE → Galaxy S26 FE: 1, Xiaomi 15T Pro → Xiaomi 17T Pro: 8) y, por prudencia, con todos los hermanos medidos, el mayor error fue ese. Tensor G6, la generación siguiente del Tensor G5",
@@ -4449,17 +4449,17 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 0.8,
-    "lo": 7.9,
-    "hi": 9.5
+    "m": 0.48,
+    "lo": 8.74,
+    "hi": 9.7
    },
    "opinion": {
-    "t": "11 piezas de 11 medios: 5 a favor, 5 con reservas, 1 en contra; postura media 6,8 sobre 10; nota media 9,2/10 en el único que da nota. 4 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 6,9 a 8,7",
+    "t": "11 piezas de 11 medios: 5 a favor, 5 con reservas, 1 en contra; postura media 6,8 sobre 10; nota media 9,2/10 en el único que da nota. 4 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 8,1 a 9,2",
     "src": [],
     "est": true,
-    "m": 0.91,
-    "lo": 6.87,
-    "hi": 8.69,
+    "m": 0.55,
+    "lo": 8.12,
+    "hi": 9.21,
     "unv": 4
    }
   },
@@ -4646,11 +4646,11 @@ window.EVIDENCE = {
  },
  "oneplus15": {
   "scores": {
-   "fluidez": 8.2,
-   "camara": 7.8,
-   "bateria": 9.7,
-   "pantalla": 7.8,
-   "opinion": 7.0
+   "fluidez": 8.92,
+   "camara": 8.68,
+   "bateria": 9.82,
+   "pantalla": 8.68,
+   "opinion": 8.2
   },
   "why": {
    "bateria": {
@@ -4665,7 +4665,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,78\" (9,0 por tamaño); 1.364 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,78\" (9,4 por tamaño); 1.364 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -4681,7 +4681,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -4694,12 +4694,12 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.5,
-    "lo": 6.33,
-    "hi": 9.33
+    "m": 0.9,
+    "lo": 7.8,
+    "hi": 9.6
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2031 (7,5); rendimiento en apps sin medir en Notebookcheck v8: no hay ningún hermano medido con el mismo hardware, así que se usa la mediana de los gama alta medidos (94 %) con margen ± 17 (la mayor distancia de un gama alta medido a esa mediana)",
+    "t": "parches de seguridad hasta 2031 (8,5); rendimiento en apps sin medir en Notebookcheck v8: no hay ningún hermano medido con el mismo hardware, así que se usa la mediana de los gama alta medidos (94 %) con margen ± 17 (la mayor distancia de un gama alta medido a esa mediana)",
     "src": [
      {
       "l": "Soporte oficial",
@@ -4707,12 +4707,12 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.7,
-    "lo": 6.45,
-    "hi": 8.75
+    "m": 1.02,
+    "lo": 7.87,
+    "hi": 9.25
    },
    "opinion": {
-    "t": "19 piezas de 18 medios: 6 a favor, 11 con reservas, 2 en contra (si un medio publicó varias piezas, se hace la media de las suyas y cuenta una vez); postura media 6,1 sobre 10; nota media 9,0/10 en los 4 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 6,8 a 7,0. Ajuste nuestro (supuesto, no viene de los análisis): −0,5 porque OnePlus dejó de lanzar móviles en Europa (jul. 2026) y los análisis son anteriores",
+    "t": "19 piezas de 18 medios: 6 a favor, 11 con reservas, 2 en contra (si un medio publicó varias piezas, se hace la media de las suyas y cuenta una vez); postura media 6,1 sobre 10; nota media 9,0/10 en los 4 que dan nota. 1 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 8,1 a 8,2. Ajuste nuestro (supuesto, no viene de los análisis): −0,5 porque OnePlus dejó de lanzar móviles en Europa (jul. 2026) y los análisis son anteriores",
     "src": [
      {
       "l": "OnePlus",
@@ -4720,9 +4720,9 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0.14,
-    "lo": 6.77,
-    "hi": 7.04,
+    "m": 0.08,
+    "lo": 8.06,
+    "hi": 8.23,
     "unv": 1
    }
   },
@@ -5010,11 +5010,11 @@ window.EVIDENCE = {
  },
  "oneplus13": {
   "scores": {
-   "fluidez": 8.2,
-   "camara": 7.8,
-   "bateria": 6.7,
-   "pantalla": 7.6,
-   "opinion": 7.7
+   "fluidez": 8.92,
+   "camara": 8.68,
+   "bateria": 8.02,
+   "pantalla": 8.56,
+   "opinion": 8.62
   },
   "why": {
    "bateria": {
@@ -5029,7 +5029,7 @@ window.EVIDENCE = {
     "m": 0
    },
    "pantalla": {
-    "t": "6,82\" (9,3 por tamaño); 1.204 nits de brillo máximo en automático (GSMArena)",
+    "t": "6,82\" (9,6 por tamaño); 1.204 nits de brillo máximo en automático (GSMArena)",
     "src": [
      {
       "l": "GSMArena",
@@ -5037,7 +5037,7 @@ window.EVIDENCE = {
      }
     ],
     "est": false,
-    "m": 0,
+    "m": 0.0,
     "lo": null,
     "hi": null
    },
@@ -5050,12 +5050,12 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.5,
-    "lo": 6.33,
-    "hi": 9.33
+    "m": 0.9,
+    "lo": 7.8,
+    "hi": 9.6
    },
    "fluidez": {
-    "t": "parches de seguridad hasta 2031 (7,5); rendimiento en apps sin medir en Notebookcheck v8: no hay ningún hermano medido con el mismo hardware, así que se usa la mediana de los gama alta medidos (94 %) con margen ± 17 (la mayor distancia de un gama alta medido a esa mediana)",
+    "t": "parches de seguridad hasta 2031 (8,5); rendimiento en apps sin medir en Notebookcheck v8: no hay ningún hermano medido con el mismo hardware, así que se usa la mediana de los gama alta medidos (94 %) con margen ± 17 (la mayor distancia de un gama alta medido a esa mediana)",
     "src": [
      {
       "l": "Soporte (según androidauthority.com; sin página oficial con fecha)",
@@ -5063,12 +5063,12 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 1.7,
-    "lo": 6.45,
-    "hi": 8.75
+    "m": 1.02,
+    "lo": 7.87,
+    "hi": 9.25
    },
    "opinion": {
-    "t": "24 piezas de 22 medios: 15 a favor, 6 con reservas, 3 en contra (si un medio publicó varias piezas, se hace la media de las suyas y cuenta una vez); postura media 7,5 sobre 10; nota media 8,8/10 en los 8 que dan nota. 5 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 6,9 a 8,0. Ajuste nuestro (supuesto, no viene de los análisis): −0,5 porque OnePlus dejó de lanzar móviles en Europa (jul. 2026) y los análisis son anteriores",
+    "t": "24 piezas de 22 medios: 15 a favor, 6 con reservas, 3 en contra (si un medio publicó varias piezas, se hace la media de las suyas y cuenta una vez); postura media 7,5 sobre 10; nota media 8,8/10 en los 8 que dan nota. 5 de esos análisis no se pudieron volver a leer y conservan una postura sin verificar: si todos fueran en contra o todos a favor, esta nota iría de 8,1 a 8,8. Ajuste nuestro (supuesto, no viene de los análisis): −0,5 porque OnePlus dejó de lanzar móviles en Europa (jul. 2026) y los análisis son anteriores",
     "src": [
      {
       "l": "OnePlus",
@@ -5076,9 +5076,9 @@ window.EVIDENCE = {
      }
     ],
     "est": true,
-    "m": 0.57,
-    "lo": 6.86,
-    "hi": 8.0,
+    "m": 0.34,
+    "lo": 8.12,
+    "hi": 8.8,
     "unv": 5
    }
   },
@@ -5418,27 +5418,27 @@ window.EVIDENCE_META = {
  "scales": [
   [
    "Qué significa la nota",
-   "No es la calidad absoluta del móvil, sino lo bien que encaja con lo que busca tu padre: 5 = flojo para él dentro de la gama alta de hoy, 10 = de lo mejor medido. Por eso, por ejemplo, 6,3\" puntúa bajo en pantalla aunque sea una pantalla excelente."
+   "No es la calidad absoluta del móvil, sino lo bien que encaja con lo que busca tu padre, en una escala de 4 a 10 pensada para la gama alta de hoy: 7 = flojo para él, 8,5 = bueno, 10 = de lo mejor medido. Por eso, por ejemplo, 6,3\" puntúa bajo en pantalla aunque sea una pantalla excelente."
   ],
   [
    "Batería (uso mixto)",
-   "Horas de la prueba de uso activo de GSMArena, igual para los 19 (11 h = 5, 24 h = 10). Es uso mixto (llamadas, web, vídeo), no una ruta con GPS. Es la mejor prueba común disponible, pero nadie ha comprobado que ordene los móviles igual que una ruta con GPS. Cada ficha añade cómo de preciso es su GPS según Notebookcheck."
+   "Horas de la prueba de uso activo de GSMArena, igual para los 19 (11 h = 7, 24 h = 10). Es uso mixto (llamadas, web, vídeo), no una ruta con GPS. Es la mejor prueba común disponible, pero nadie ha comprobado que ordene los móviles igual que una ruta con GPS. Cada ficha añade cómo de preciso es su GPS según Notebookcheck."
   ],
   [
    "Pantalla",
-   "Mitad tamaño (6,3\" = 5, 6,9\" = 10; prefiere mediana-grande) y mitad brillo máximo medido por GSMArena (1.000 nits = 5, 2.100 = 10), que es lo que se nota al sol."
+   "Mitad tamaño (6,3\" = 7, 6,9\" = 10; prefiere mediana-grande) y mitad brillo máximo medido por GSMArena (1.000 nits = 7, 2.100 = 10), que es lo que se nota al sol."
   ],
   [
    "Cámara (general)",
-   "Nota de cámara de Notebookcheck, mismo método para todos (75 % = 5, 90 % = 10). Mide la cámara en general; no hay una prueba común de zoom para paisaje, así que el zoom se ve en los análisis y en X."
+   "Nota de cámara de Notebookcheck, mismo método para todos (75 % = 7, 90 % = 10). Mide la cámara en general; no hay una prueba común de zoom para paisaje, así que el zoom se ve en los análisis y en X."
   ],
   [
    "Fluidez y años",
-   "Mitad años de actualizaciones de seguridad (2029 = 5, 2033 = 10) y mitad rendimiento en apps medido por Notebookcheck (75 % = 5, 100 % = 10)."
+   "Mitad años de actualizaciones de seguridad (2029 = 7, 2033 = 10) y mitad rendimiento en apps medido por Notebookcheck (75 % = 7, 100 % = 10)."
   ],
   [
    "Opinión de los análisis",
-   "Todos los análisis profesionales, también los que no dan nota, clasificados con la misma regla: ¿lo recomiendan a alguien que viene de un móvil antiguo? (sí 10, con reservas 5, no 0). Si la única pega es el precio de lanzamiento, cuenta como «sí», porque el precio ya puntúa aparte (ojo: las notas numéricas de los medios sí incluyen su opinión del precio). Un medio con varias piezas sobre el mismo móvil cuenta una vez, con la media de sus posturas. Las posturas que no se pudieron volver a leer se marcan como «sin verificar». Se hace la media con sus notas. Las estrellas de las tiendas y lo que se dice en X se enseñan pero no puntúan: las estrellas casi siempre dan 4,4–4,8 y mezclan variantes o reseñas de la propia marca; X sirve para ver problemas, no cuánta gente los sufre."
+   "Todos los análisis profesionales, también los que no dan nota, clasificados con la misma regla: ¿lo recomiendan a alguien que viene de un móvil antiguo? (sí 10, con reservas 7, no 4). Si la única pega es el precio de lanzamiento, cuenta como «sí», porque el precio ya puntúa aparte (ojo: las notas numéricas de los medios sí incluyen su opinión del precio). Un medio con varias piezas sobre el mismo móvil cuenta una vez, con la media de sus posturas. Las posturas que no se pudieron volver a leer se marcan como «sin verificar». Se hace la media con sus notas. Las estrellas de las tiendas y lo que se dice en X se enseñan pero no puntúan: las estrellas casi siempre dan 4,4–4,8 y mezclan variantes o reseñas de la propia marca; X sirve para ver problemas, no cuánta gente los sufre."
   ],
   [
    "Datos que faltan",
@@ -5521,5 +5521,5 @@ window.EVIDENCE_META = {
    "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html"
   ]
  ],
- "estimates": "«Estimada» = ese laboratorio no lo midió: se da el rango posible (entre… y…) y la web avisa si el ganador cambiaría dentro de él. «Incierta» = algunas posturas no se pudieron volver a leer."
+ "estimates": "«Estimada» = ese laboratorio no lo midió: se da el rango posible (entre… y…). «Incierta» = algunas posturas no se pudieron volver a leer."
 };

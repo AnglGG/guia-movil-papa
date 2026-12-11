@@ -18,7 +18,7 @@
     --line: #E5E5EA;
     --ink: #111111;
     --ink-2: #48484A;
-    --muted: #86868B;
+    --muted: #6E6E73;
     --good: #0F7B5F;
     --good-bg: #EEF7F4;
     --warn: #9A5B0C;
@@ -100,8 +100,8 @@
   }
   .hero-btn-ghost:hover { color: #FFFFFF; background: rgba(255,255,255,.18); }
   .hero-stats {
-    display: flex; gap: 30px; flex-wrap: wrap;
-    border-top: 1px solid rgba(255,255,255,.15); padding-top: 20px; max-width: 560px;
+    display: grid; grid-template-columns: repeat(3, auto); justify-content: start; column-gap: 40px; row-gap: 16px;
+    border-top: 1px solid rgba(255,255,255,.15); padding-top: 20px; max-width: 680px;
   }
   .hero-stat-v { font-size: 1.08rem; font-weight: 700; color: #FFFFFF; }
   .hero-stat-k { font-size: .8rem; color: #8E99A8; margin-top: 2px; }
@@ -110,7 +110,7 @@
   .wrap { max-width: 980px; margin: 0 auto; padding: 48px 20px 64px; }
 
   .page-head { margin-bottom: 22px; }
-  .page-head h1 { font-size: clamp(1.7rem, 4vw, 2.35rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.12; }
+  .page-head h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.12; }
   .page-head p { font-size: .96rem; color: var(--ink-2); margin-top: 6px; }
 
   /* ---------- Interactive weights panel (v1 style, minimalist) ---------- */
@@ -189,7 +189,8 @@
 
   /* ---------- Visual Top 4 gallery ---------- */
   .gallery-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-  .gallery-title { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .gallery-title { font-size: clamp(1.35rem, 3vw, 1.7rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.15; color: var(--ink); }
+  .ico { width: 1em; height: 1em; vertical-align: -.14em; margin-left: 4px; }
   .gallery-count { font-size: .82rem; color: var(--muted); }
 
   .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
@@ -200,8 +201,14 @@
   }
   .g-card:hover { border-color: #9A9AA2; transform: translateY(-2px); }
   .g-card.active { border-color: var(--ink); background: var(--soft); }
-  .g-rank { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
-  .g-card.active .g-rank { color: var(--good); }
+  .g-card { position: relative; }
+  .g-rank {
+    position: absolute; top: 10px; left: 10px; min-width: 26px; height: 26px; padding: 0 7px; border-radius: 999px;
+    display: grid; place-items: center; font-size: .8rem; font-weight: 700; font-variant-numeric: tabular-nums;
+    background: var(--soft); color: var(--ink-2); border: 1px solid var(--line);
+  }
+  .g-card.active .g-rank { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .g-best { font-size: .72rem; font-weight: 600; color: var(--good); }
   .g-card img { height: 132px; width: auto; max-width: 100%; object-fit: contain; mix-blend-mode: multiply; margin: 4px 0; }
   .g-name { font-size: .98rem; font-weight: 700; color: var(--ink); line-height: 1.2; }
   .g-score { font-size: 1.55rem; font-weight: 800; letter-spacing: -.03em; color: var(--ink); line-height: 1.05; margin: 2px 0; }
@@ -220,8 +227,11 @@
     background: #fff; margin-bottom: 20px;
   }
   .detail-top {
-    display: grid; grid-template-columns: .92fr 1.08fr; gap: 32px; padding: 28px; align-items: start;
+    display: grid; grid-template-columns: .92fr 1.08fr; gap: 32px; padding: 28px; align-items: center;
   }
+  .d-scores { padding: 0 28px 24px; }
+  .d-scores h3 { font-size: .95rem; font-weight: 700; margin-bottom: 12px; }
+  .d-scores h3 span { font-weight: 500; color: var(--muted); font-size: .84rem; }
   .d-left { display: flex; flex-direction: column; gap: 16px; }
   .d-stage {
     background: var(--soft); border-radius: var(--r-lg); aspect-ratio: 4 / 3.5;
@@ -235,8 +245,8 @@
   .d-score b { font-size: 1.25rem; color: var(--ink); font-weight: 700; margin-right: 2px; }
 
   /* Clean horizontal score bars */
-  .s-bars { display: flex; flex-direction: column; gap: 9px; padding: 2px 2px 0; }
-  .s-bar { display: grid; grid-template-columns: 78px 1fr 32px; align-items: center; gap: 10px; font-size: .86rem; }
+  .s-bars { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 40px; }
+  .s-bar { display: grid; grid-template-columns: 150px 1fr 34px; align-items: center; gap: 12px; font-size: .88rem; }
   .s-bar-name { color: var(--ink-2); font-weight: 500; }
   .s-bar-track { height: 7px; border-radius: 999px; background: #E6E4DF; overflow: hidden; }
   .s-bar-fill { height: 100%; border-radius: 999px; background: var(--ink); transition: width .5s var(--ease); }
@@ -244,7 +254,6 @@
   .s-bar-fill.low { background: #B46509; }
   .s-bar-val { text-align: right; font-weight: 700; color: var(--ink); }
 
-  .d-eyebrow { font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--good); margin-bottom: 5px; }
   .d-name { font-size: clamp(1.6rem, 3.6vw, 2.2rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.1; }
   .d-variant { font-size: .86rem; color: var(--muted); margin-top: 3px; }
   .d-why { font-size: .98rem; color: var(--ink-2); margin: 12px 0 16px; }
@@ -365,6 +374,8 @@
     .gallery { grid-template-columns: 1fr 1fr; }
     .detail-top { grid-template-columns: 1fr; gap: 22px; padding: 22px; }
     .d-stage { max-width: 280px; margin: 0 auto; width: 100%; }
+    .d-scores { padding: 0 22px 22px; }
+    .s-bars { grid-template-columns: 1fr; }
   }
   @media (max-width: 560px) {
     .hero { min-height: 66vh; padding: 40px 16px 36px; }
@@ -377,6 +388,8 @@
     .d-pc, .rest-rows { grid-template-columns: 1fr; }
     .d-pc, .d-more summary, .d-more-body { padding-left: 18px; padding-right: 18px; }
     .g-card img { height: 104px; }
+    .hero-stats { grid-template-columns: 1fr 1fr; }
+    .s-bar { grid-template-columns: 128px 1fr 32px; }
   }
 </style>
 </head>
@@ -386,13 +399,12 @@
   <img class="hero-bg" src="img/s25_hero.png" alt="Smartphones de gama alta" />
   <div class="hero-scrim"></div>
   <div class="hero-in">
-    <span class="hero-kicker">Guía personalizada · Diciembre 2026</span>
     <h1>Tu próximo móvil, sin rodeos.</h1>
     <p class="hero-lead">
       <strong>19 móviles nuevos</strong> entre 600 y 800 € con precios reales por tienda. Tú decides qué valoras más y el ranking se ordena solo.
     </p>
     <div class="hero-actions">
-      <a class="hero-btn" href="#explorar">Elegir lo que importa ↓</a>
+      <a class="hero-btn" href="#explorar">Elegir lo que importa <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <a class="hero-btn-ghost" href="#results">Ir directo al Top 4</a>
     </div>
     <div class="hero-stats">
@@ -414,7 +426,7 @@
 
 <main class="wrap" id="explorar">
   <div class="page-head">
-    <h1>Ajusta tus prioridades</h1>
+    <h2>Ajusta tus prioridades</h2>
     <p>Mueve las barras según lo que más te importe y toca cualquier móvil para ver sus notas y precios por tienda.</p>
   </div>
 
