@@ -47,64 +47,77 @@
   a:hover { text-decoration-color: var(--ink); }
   :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 8px; }
 
-  /* ---------- Full-bleed dark editorial cover ---------- */
+  /* ---------- Portada: los tres primeros, en foto real ---------- */
   .hero {
-    position: relative;
-    min-height: 76vh;
-    background: #0A0D13;
-    color: #FFFFFF;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-    padding: 56px 20px 52px;
-  }
-  .hero-bg {
-    position: absolute; right: -4%; top: 0; height: 100%; width: 66%;
-    object-fit: cover; object-position: center; opacity: .9;
-    animation: heroZoom 1.4s var(--ease) forwards;
-  }
-  @keyframes heroZoom { from { transform: scale(1.06); opacity: .55; } to { transform: scale(1); opacity: .9; } }
-  .hero-scrim {
-    position: absolute; inset: 0;
-    background: linear-gradient(95deg, #0A0D13 0%, #0A0D13 38%, rgba(10,13,19,.72) 60%, rgba(10,13,19,.12) 100%);
+    --muted: #5E5E63;
+    position: relative; overflow: hidden;
+    background: radial-gradient(55% 75% at 74% 48%, #FFFFFF 0%, rgba(255,255,255,0) 72%), #F2EFE9;
+    padding: 72px 20px 64px;
   }
   .hero-in {
-    position: relative; z-index: 2; max-width: 980px; width: 100%; margin: 0 auto;
-  }
-  .hero-kicker {
-    display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .14em;
-    text-transform: uppercase; color: #7BB7F0; margin-bottom: 14px;
+    max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+    gap: 32px; align-items: center;
   }
   .hero h1 {
-    font-size: clamp(2.5rem, 6vw, 4.4rem); font-weight: 800; letter-spacing: -.04em;
-    line-height: 1.03; max-width: 580px; margin-bottom: 16px; color: #FFFFFF;
+    font-size: clamp(2.3rem, 4.4vw, 3.5rem); font-weight: 800; letter-spacing: -.045em; line-height: 1.04;
+    margin-bottom: 18px; text-wrap: balance;
   }
-  .hero-lead {
-    font-size: clamp(1.02rem, 2vw, 1.24rem); color: #C7D1DF; max-width: 500px;
-    margin-bottom: 28px; line-height: 1.5;
-  }
-  .hero-lead strong { color: #FFFFFF; font-weight: 600; }
+  .hero h1 em { font-style: normal; color: var(--good); }
+  .hero-lead { font-size: clamp(1.02rem, 1.6vw, 1.16rem); color: var(--ink-2); max-width: 44ch; margin-bottom: 28px; line-height: 1.55; }
+  .hero-lead strong { color: var(--ink); font-weight: 600; }
   .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 36px; }
-  .hero-btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    background: #FFFFFF; color: #0A0D13; font-weight: 700; font-size: .95rem;
-    padding: 13px 24px; border-radius: 999px; text-decoration: none;
-    transition: transform .2s var(--ease), box-shadow .2s;
+  .hero-btn, .hero-btn-ghost {
+    display: inline-flex; align-items: center; gap: 6px; height: 48px; padding: 0 22px; border-radius: 999px;
+    font-weight: 600; font-size: .95rem; text-decoration: none;
+    transition: transform .25s var(--ease), box-shadow .25s var(--ease), background .2s;
   }
-  .hero-btn:hover { color: #0A0D13; transform: translateY(-2px); box-shadow: 0 10px 28px rgba(255,255,255,.16); }
-  .hero-btn-ghost {
-    display: inline-flex; align-items: center; gap: 8px;
-    background: rgba(255,255,255,.1); color: #FFFFFF; border: 1px solid rgba(255,255,255,.22);
-    font-weight: 600; font-size: .95rem; padding: 13px 22px; border-radius: 999px; text-decoration: none;
-    transition: background .2s;
-  }
-  .hero-btn-ghost:hover { color: #FFFFFF; background: rgba(255,255,255,.18); }
+  .hero-btn { background: var(--ink); color: #fff; box-shadow: 0 8px 22px rgba(17,17,17,.16); }
+  .hero-btn:hover { color: #fff; transform: translateY(-2px); box-shadow: 0 14px 30px rgba(17,17,17,.22); }
+  .hero-btn-ghost { background: rgba(255,255,255,.75); color: var(--ink); border: 1px solid var(--line); }
+  .hero-btn-ghost:hover { background: #fff; color: var(--ink); }
   .hero-stats {
-    display: grid; grid-template-columns: repeat(3, auto); justify-content: start; column-gap: 40px; row-gap: 16px;
-    border-top: 1px solid rgba(255,255,255,.15); padding-top: 20px; max-width: 680px;
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; row-gap: 14px;
+    border-top: 1px solid var(--line); padding-top: 18px;
   }
-  .hero-stat-v { font-size: 1.08rem; font-weight: 700; color: #FFFFFF; }
-  .hero-stat-k { font-size: .8rem; color: #8E99A8; margin-top: 2px; }
+  .hero-stat-v { font-size: 1.04rem; font-weight: 700; }
+  .hero-stat-k { font-size: .8rem; color: var(--muted); margin-top: 2px; }
+
+  /* Escaparate: fotos reales de los tres primeros del ranking */
+  .showcase { position: relative; display: grid; grid-template-columns: 1fr 1.4fr 1fr; align-items: end; gap: 0 6px; }
+  .hp {
+    display: flex; flex-direction: column; align-items: center; gap: 10px; background: none; border: 0; padding: 0; cursor: pointer;
+    font: inherit; color: inherit; text-align: center;
+    opacity: 0; transform: translateY(28px); animation: hpIn 1.1s var(--ease) forwards;
+  }
+  .hp:nth-child(1) { order: 2; animation-delay: 0s; } .hp:nth-child(2) { order: 1; animation-delay: .12s; } .hp:nth-child(3) { order: 3; animation-delay: .22s; }
+  .showcase-note { order: 4; }
+  @keyframes hpIn { to { opacity: 1; transform: none; } }
+  .hp-img { position: relative; width: 100%; aspect-ratio: 1; display: grid; place-items: end center; }
+  .hp-img img {
+    width: 100%; height: 100%; object-fit: contain; object-position: bottom;
+    filter: drop-shadow(0 26px 22px rgba(60,45,30,.18)) drop-shadow(0 4px 6px rgba(60,45,30,.12));
+    transition: transform .6s var(--ease);
+  }
+  .hp:hover .hp-img img, .hp:focus-visible .hp-img img { transform: translateY(-8px) scale(1.02); }
+  .hp-img::after {
+    content: ""; position: absolute; left: 18%; right: 18%; bottom: -6px; height: 14px; border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(60,45,30,.22), rgba(60,45,30,0)); z-index: -1;
+  }
+  .hp-name { font-size: .92rem; font-weight: 600; line-height: 1.2; }
+  .hp-chip {
+    display: inline-flex; align-items: baseline; gap: 7px; padding: 7px 13px; border-radius: 999px;
+    background: rgba(255,255,255,.85); border: 1px solid var(--line); font-size: .84rem; font-weight: 600; white-space: nowrap;
+  }
+  .hp-chip b { font-size: 1.02rem; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .hp-chip i { font-style: normal; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--soft); font-size: .72rem; font-weight: 700; color: var(--ink-2); }
+  .hp.first .hp-chip { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .hp.first .hp-chip b { color: #7FE0BD; }
+  .hp.first .hp-chip i { background: rgba(255,255,255,.16); color: #fff; }
+  .showcase-note { grid-column: 1 / -1; text-align: center; font-size: .8rem; color: var(--muted); margin-top: 6px; }
+  @media (prefers-reduced-motion: reduce) {
+    .hp { animation: none; opacity: 1; transform: none; }
+    .hp-img img { transition: none; }
+  }
 
   /* ---------- Page container ---------- */
   .wrap { max-width: 980px; margin: 0 auto; padding: 48px 20px 64px; }
@@ -369,6 +382,8 @@
   .foot { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line); font-size: .78rem; color: var(--muted); line-height: 1.55; }
 
   @media (max-width: 860px) {
+    .hero-in { grid-template-columns: 1fr; gap: 26px; }
+    .showcase { order: -1; max-width: 520px; margin: 0 auto; width: 100%; }
     .sliders-grid { grid-template-columns: repeat(2, 1fr); }
     .ctrl-grid { grid-template-columns: 1fr; }
     .gallery { grid-template-columns: 1fr 1fr; }
@@ -378,9 +393,11 @@
     .s-bars { grid-template-columns: 1fr; }
   }
   @media (max-width: 560px) {
-    .hero { min-height: 66vh; padding: 40px 16px 36px; }
-    .hero-bg { width: 100%; right: 0; opacity: .38; }
-    .hero-scrim { background: linear-gradient(180deg, rgba(10,13,19,.5) 0%, #0A0D13 88%); }
+    .hero { padding: 28px 16px 40px; }
+    .hp-chip { font-size: .74rem; padding: 6px 9px; gap: 5px; }
+    .hp-chip b { font-size: .9rem; }
+    .hp-chip i { display: none; }
+    .hp-name { font-size: .8rem; }
     .wrap { padding: 28px 14px 48px; }
     .sliders-grid { grid-template-columns: 1fr; }
     .mode-switch { width: 100%; }
@@ -396,31 +413,32 @@
 <body>
 
 <section class="hero">
-  <img class="hero-bg" src="img/s25_hero.png" alt="Smartphones de gama alta" />
-  <div class="hero-scrim"></div>
   <div class="hero-in">
-    <h1>Tu próximo móvil, sin rodeos.</h1>
-    <p class="hero-lead">
-      <strong>19 móviles nuevos</strong> entre 600 y 800 € con precios reales por tienda. Tú decides qué valoras más y el ranking se ordena solo.
-    </p>
-    <div class="hero-actions">
-      <a class="hero-btn" href="#explorar">Elegir lo que importa <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a class="hero-btn-ghost" href="#results">Ir directo al Top 4</a>
+    <div class="hero-copy">
+      <h1><span style="white-space:nowrap">Tu próximo móvil,</span> <em>sin rodeos.</em></h1>
+      <p class="hero-lead">
+        <strong>19 móviles nuevos</strong> entre 600 y 800 € con precios reales por tienda. Tú decides qué valoras más y el ranking se ordena solo.
+      </p>
+      <div class="hero-actions">
+        <a class="hero-btn" href="#explorar">Elegir lo que importa <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="hero-btn-ghost" href="#results">Ir directo al Top 4</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-v">600 – 800 €</div>
+          <div class="hero-stat-k">Nuevo · Precios por tienda</div>
+        </div>
+        <div>
+          <div class="hero-stat-v">5 marcas</div>
+          <div class="hero-stat-k">Samsung · Xiaomi · Google · OnePlus · Honor</div>
+        </div>
+        <div>
+          <div class="hero-stat-v">Watch 7 claro</div>
+          <div class="hero-stat-k">Oficial vs solución manual</div>
+        </div>
+      </div>
     </div>
-    <div class="hero-stats">
-      <div>
-        <div class="hero-stat-v">600 – 800 €</div>
-        <div class="hero-stat-k">Nuevo · Precios por tienda</div>
-      </div>
-      <div>
-        <div class="hero-stat-v">5 marcas</div>
-        <div class="hero-stat-k">Samsung · Xiaomi · Google · OnePlus · Honor</div>
-      </div>
-      <div>
-        <div class="hero-stat-v">Watch 7 claro</div>
-        <div class="hero-stat-k">Oficial vs solución manual</div>
-      </div>
-    </div>
+    <div class="showcase" id="showcase" aria-label="Los tres primeros del ranking"></div>
   </div>
 </section>
 
@@ -438,9 +456,9 @@
   </footer>
 </main>
 
-<script src="data.js?v=202612111419"></script>
-<script src="prices.js?v=202612111419"></script>
-<script src="evidence.js?v=202612111419"></script>
-<script src="page.js?v=202612111419"></script>
+<script src="data.js?v=202612111429"></script>
+<script src="prices.js?v=202612111429"></script>
+<script src="evidence.js?v=202612111429"></script>
+<script src="page.js?v=202612111429"></script>
 </body>
 </html>

@@ -562,10 +562,28 @@
     }));
   }
 
+  // Portada: fotos reales de los tres primeros con tus barras actuales
+  const showcaseEl = document.getElementById("showcase");
+  function renderHero() {
+    if (!showcaseEl) return;
+    const top = compute().shown.slice(0, 3).filter(x => x.p.img);
+    showcaseEl.innerHTML = top.map((x, i) => `<button class="hp ${i === 0 ? "first" : ""}" type="button" data-hero="${x.p.id}" aria-label="${esc(x.p.name)}, puesto ${i + 1}, nota ${fmt(x.s)}">
+        <span class="hp-img"><img src="${x.p.img}" alt="" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} /></span>
+        <span class="hp-name">${esc(x.p.name)}</span>
+        <span class="hp-chip"><i>${i + 1}</i><b>${fmt(x.s)}</b>/ 10</span>
+      </button>`).join("") + `<p class="showcase-note">Los tres primeros con los ajustes de partida. Toca uno para ver su ficha.</p>`;
+    showcaseEl.querySelectorAll("[data-hero]").forEach(b => b.addEventListener("click", () => {
+      state.selectedId = b.dataset.hero;
+      renderResults();
+      document.getElementById("results").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    }));
+  }
+
   function renderAll() {
     renderControls();
     renderResults();
   }
+  renderHero();
 
   renderAll();
 })();
